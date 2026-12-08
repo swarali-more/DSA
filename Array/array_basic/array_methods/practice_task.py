@@ -23,6 +23,11 @@ arr5 = [10,20,30,40,50]
 arr5.pop(2)
 print(arr5)
 
+# Q6 - Add multiple elements using extend()
+arr6 = [10, 20, 30]
+arr6.extend([40, 50, 60])
+print(arr6)
+
 
 arr = [1, 2, 3]
 
@@ -31,3 +36,4 @@ arr.insert(1, 10)
 arr.remove(2)
 
 print(arr)
+
